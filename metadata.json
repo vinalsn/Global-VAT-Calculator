@@ -1,0 +1,5 @@
+{
+  "name": "Global VAT Calculator",
+  "description": "A responsive web app that calculates Value Added Tax (VAT) for countries and regions worldwide. It supports standard, reduced, zero, and exempt rates, multiple currencies, and provides invoice-friendly outputs.",
+  "requestFramePermissions": []
+}
